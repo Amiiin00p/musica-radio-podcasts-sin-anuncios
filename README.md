@@ -2,7 +2,7 @@
 
 Proyecto Intermodular · 1º CFGS ASIR · IES El Caminàs
 
-**Autores:** Alex Serra Valles y Amin El Haki ([@hydra00h](https://github.com/hydra00h))
+**Autores:** Alex Serra Valles y Amin El Haki ([@Amiiin00p](https://github.com/Amiiin00p))
 
 ## Elevator pitch
 
@@ -48,4 +48,3 @@ Proyecto Intermodular · 1º CFGS ASIR · IES El Caminàs
 
 - Tablero Kanban: [Trello](https://trello.com/b/7EtmJk1p/musica-radio-y-podcasts-sin-anuncios-ni-interrupciones)
 - Elevator pitch: [Notion](https://wakeful-quit-d47.notion.site/M-sica-radio-y-podcasts-sin-anuncios-ni-interrupciones-413c4248d52280b58466f8366e181f4b)
-
