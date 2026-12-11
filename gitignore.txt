@@ -1,0 +1,48 @@
+# Contraseñas y variables de entorno
+.env
+.env.*
+!.env.example
+
+# Claves SSH y certificados
+id_rsa*
+id_ed25519*
+*.pem
+*.key
+*.crt
+letsencrypt/
+
+# Datos de los contenedores (bases de datos, configuración, cachés)
+data/
+config/
+cache/
+
+# Música y podcasts (pesan mucho y no se pueden redistribuir)
+music/
+podcasts/
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.opus
+
+# Copias de seguridad
+backups/
+*.tar
+*.tar.gz
+*.zip
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
