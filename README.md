@@ -2,7 +2,7 @@
 
 Proyecto Intermodular · 1º CFGS ASIR · IES El Caminàs
 
-**Autores:** Alex Serra Valles y Amin El Haki ([@Amiiin00p](https://github.com/Amiiin00p))
+**Autores:** Alex Serra Valles ([@serra2008](https://github.com/serra2008)) y Amin El Haki ([@Amiiin00p](https://github.com/Amiiin00p))
 
 ## Elevator pitch
 
